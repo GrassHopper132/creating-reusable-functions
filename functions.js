@@ -77,5 +77,52 @@ Average Age: 3850831622.2
    // part 3
    
 
+function incrementAgeDirectly(personObj) {
+   if (personObj.age === undefined) {
+        personObj.age = 0;
+    } else {
+        personObj.age += 1;
+    }
+
+   function incrementAgeOnCopy(personObj) {
+    const copy = { 
+        ...personObj,
+        updated_at: personObj.updated_at ? new Date(personObj.updated_at.getTime()) : undefined
+    };
+
+    if (copy.age === undefined) {
+        copy.age = 0;
+    } else {
+        copy.age += 1;
+    }
+
+    copy.updated_at = new Date();
+    return copy; 
+} 
+
+
+
+const originalPerson = { name: "Alex", age: 30 };
+
+// console.log("--- Testing Function 1 (Direct Modification) ---");
+incrementAgeDirectly(originalPerson);
+// console.log("Original Person after Func 1:", originalPerson); 
+
+// console.log("\n--- Testing Function 2 (Copy Modification) ---");
+const backupPerson = { name: "Jordan", age: 25 };
+const modifiedCopy = incrementAgeOnCopy(backupPerson);
+
+// console.log("Original Person stays the same:", backupPerson); 
+// console.log("Returned Copy is modified:", modifiedCopy);
+   
+--- Testing Function 1 (Direct Modification) ---
+Original Person after Func 1: { name: 'Alex', age: 31, updated_at: 2026-07-12T17:38:57.661Z }
+
+--- Testing Function 2 (Copy Modification) ---
+Original Person stays the same: { name: 'Jordan', age: 25 }
+Returned Copy is modified: { name: 'Jordan', age: 26, updated_at: 2026-07-12T17:38:57.662Z }
+   // i used google heavily for this, was so confusing
+
+   
 
 
