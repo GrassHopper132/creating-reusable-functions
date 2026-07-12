@@ -124,5 +124,24 @@ Returned Copy is modified: { name: 'Jordan', age: 26, updated_at: 2026-07-12T17:
    // i used google heavily for this, was so confusing
 
    
+// part 5 I used the script  from class on friday 10th to complete this part
 
+   for (key in vehicle2){
+    console.log(vehicle2[key])
+      // this could be optimitzed
+      for (const key in vehicle2) {
+    console.log(`${key}: ${vehicle2[key]}`);
+         // can me for a better and more clearer outcome
+         //everything is basically up to the person tyring to find the info and what type of info
+         // Its more than one way to do or look for info and that makes it challenging.
+
+
+         
+
+   
+
+
+
+
+   
 
