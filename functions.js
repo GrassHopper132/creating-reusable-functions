@@ -12,4 +12,17 @@ const sizeLimit = 6;
     const longWords = kitchenStuff.filter(word => word.length > sizeLimit);
     //console.log(longWords);   [ 'microwave', 'air fryer' ]
 // trying a recursion logic
+function printUpTo(n, current = 1) {
+    if (current > n) {
+        return;
+    }
+//     console.log(current);
+//     printUpTo(n, current + 1);
+// }
 
+// printUpTo(5);    
+// 1
+// 2
+// 3
+// 4
+// 5
