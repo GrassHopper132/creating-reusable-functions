@@ -51,10 +51,30 @@ Sorted by age (youngest first): [
   { id: '48', name: 'Barry', occupation: 'Runner', age: '25' },
   { id: '42', name: 'Bruce', occupation: 'Knight', age: '41' }
 ]
+const updatedpersonalInfo = personalInfo.map(person => {
+    return {
+        name: person.name,
+        age: person.age + 1,
+        job: person.occupation
+    };
+  });
+  // console.log(updatedpersonalInfo);
+[
+  { name: 'Bob', age: '191', job: 'Fry Cook' },
+  { name: 'Barry', age: '251', job: 'Runner' },
+  { name: 'Bruce', age: '411', job: 'Knight' },
+  { name: 'Blaine', age: '581', job: 'Quiz Master' },
+  { name: 'Bilbo', age: '1111', job: 'None' }
+]
+    const totalAgeSum = personalInfo.reduce((total, person) => total + person.age, 0);
+  const averageAge = totalAgeSum / personalInfo.length;
+ // console.log("Total Age Sum:", totalAgeSum);
+   Total Age Sum: 019254158111
+   // console.log("Average Age:", averageAge);
+Average Age: 3850831622.2
 
 
-
-
+   // part 3
    
 
 
