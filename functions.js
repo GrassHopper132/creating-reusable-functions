@@ -26,3 +26,36 @@ function printUpTo(n, current = 1) {
 // 3
 // 4
 // 5
+// Part 2
+const personalInfo = [
+        { id: "42", name: "Bruce", occupation: "Knight", age: "41" },
+ { id: "48", name: "Barry", occupation: "Runner", age: "25" },
+ { id: "57", name: "Bob", occupation: "Fry Cook", age: "19" },
+ { id: "63", name: "Blaine", occupation: "Quiz Master", age: "58" },
+ { id: "7", name: "Bilbo", occupation: "None", age: "111" }]
+
+ personalInfo.sort((a, b) => a.age - b.age);
+ // console.log("Sorted by age (youngest first):", personalInfo);
+Sorted by age (youngest first): [
+  { id: '57', name: 'Bob', occupation: 'Fry Cook', age: '19' },
+  { id: '48', name: 'Barry', occupation: 'Runner', age: '25' },
+  { id: '42', name: 'Bruce', occupation: 'Knight', age: '41' },
+  { id: '63', name: 'Blaine', occupation: 'Quiz Master', age: '58' },
+  { id: '7', name: 'Bilbo', occupation: 'None', age: '111' }
+]
+
+  const filterOld = personalInfo.filter(person => person.age <= 50);
+  // console.log(filterOld);
+[
+  { id: '57', name: 'Bob', occupation: 'Fry Cook', age: '19' },
+  { id: '48', name: 'Barry', occupation: 'Runner', age: '25' },
+  { id: '42', name: 'Bruce', occupation: 'Knight', age: '41' }
+]
+
+
+
+
+   
+
+
+
